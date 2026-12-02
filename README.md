@@ -1,4 +1,4 @@
-# App en Kotlion sobre el Informativo UTEQ
+# App en Kotlin sobre el Informativo UTEQ
 
 <p align="center">
   <strong>Informativo UTEQ</strong><br>
